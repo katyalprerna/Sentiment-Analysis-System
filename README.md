@@ -3,8 +3,7 @@
 A deep learning model that detects positive/negative sentiment 
 from text, trained on 1.6 Million real tweets.
 
-## 🔗 Live Demo
-[Try it here](https://c7d56d0eb294dd626f.gradio.live)
+
 
 ## 🧠 Model Architecture
 - Embedding Layer (20,000 vocab size)
